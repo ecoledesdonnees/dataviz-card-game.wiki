@@ -4,6 +4,7 @@ Welcome to the Dataviz Card Game wiki!
 
 * Github repository: https://github.com/ecoledesdonnees/dataviz-card-game
 * Chatroom: https://gitter.im/ecoledesdonnees/dataviz-card-game
+* Public Trello (in French): https://trello.com/b/vlRhf3x1/jeu-de-cartes-dataviz
 
 ## Introduction
 
