@@ -4,11 +4,12 @@ Welcome to the Dataviz Card Game wiki!
 
 * Github repository: https://github.com/ecoledesdonnees/dataviz-card-game
 * Chatroom: https://gitter.im/ecoledesdonnees/dataviz-card-game
-* Public Trello (in French): https://trello.com/b/vlRhf3x1/jeu-de-cartes-dataviz
+* Public Trello [fr]: https://trello.com/b/vlRhf3x1/jeu-de-cartes-dataviz
+* Original proposal [en]: https://drive.google.com/file/d/0B0Wnp46TQKpBdHVUZDFvcUZNSmc/view?usp=sharing
 
 ## Introduction
 
-The Dataviz Card Game projects intends to create physical game cards as a support of knowledge transfer on the theme of data visualization.
+The Dataviz Card Game projects intends to create physical game cards as a support of knowledge transfer on the theme of data visualization. The Dataviz Card Game has been prototyped by Cédric Lombion in 2014, and has since become a project under the banner of Ecole des données. The work on the project has been partially financed by School of Data's innovation fund.
 
 The goals of this project are the following: 
 * Facilitate teaching of data visualization by bypassing technological barriers;
