@@ -4,7 +4,8 @@
 * [[CR #1]]
 
 ### Meta
-* [[Modèle pour compte-rendus]]  
+* [[Modèle pour compte-rendus]]
+* [[Modèle pour rapport bimensuel]]  
 * [[Modèle pour règles de jeu]]  
 * [[Brief site web]]
 * [[Liens utiles ]]
