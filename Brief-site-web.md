@@ -11,12 +11,12 @@
 * Il est simple de générer des pages thématiques au besoin (i.e. page auteur avec toutes ses contributions) via les Google spreadsheet  
 * Très simple à forker et réutiliser, tous les contenus sont sur Github directement (sauf le contenu des spreadsheet, mais l'export est simple)  
 * Pas de gestion de login, ni de serveur (et le uptime de Google et Github est de plus de 99%)  
-* Si on décide un jour de ne plus mettre à jour le projet, tous les contenus seront accessibles et réutilisables aussi longtemps que Github existera  
+* Si il est décidé un jour de ne plus mettre à jour le projet, tous les contenus seront accessibles et réutilisables aussi longtemps que Github existera  
 * Le seul élément payant serait le nom de domaine dédié  
 
 **Considérations**
 
-* J'ai privilégié des fonctionnalités relativement basiques (formulaire et tableau filtrable), qui nécessitent un minimum de temps de dev
+* Des fonctionnalités relativement basiques (formulaire et tableau filtrable) ont été privilégiées pour réduire le temps dev
 * Une url unique par item est nécessaire pour faciliter le partage
 * Les formulaires sont pensés pour structurer et faciliter la contribution sans la brider, d'où la présence systématique d'une case "commentaires" pour rajouter du texte libre
 
