@@ -99,7 +99,7 @@ Français/Anglais :
 
 ***
 
-Cédric
+**Cédric**
 
 - [ ] Créer blog sur Github
 - [ ] Relancer Samuel H sur les questions de la gamification et de l’évaluation des prototypes
@@ -108,17 +108,17 @@ Cédric
 - [ ] Proposer une nouvelle date pour le call avec Samuel Huron et Samuel Goeta (nouveau)
 - [ ] Préparer le contrat pour le développeur (nouveau)
 
-Pierre-Alain & Sylvia
+**Pierre-Alain & Sylvia**
 
 - [ ] Proposer des idées de formats de carte
 - [ ] Proposer des idées de logo, couleurs et iconographie pour le blog (nouveau)
 - [ ] Proposer des idées de processus pour l’impression de prototypes (nouveau)
 
-Pierre-Alain
+**Pierre-Alain**
 
 - [ ] Créer un wireframe pour le brief dévelopeur
 
-Tous
+**Tous**
 
 - [ ] Trouver des développeurs intéressés
 - [ ] Réfléchir à des règles de jeu
