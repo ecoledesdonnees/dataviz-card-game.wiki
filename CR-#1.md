@@ -10,7 +10,7 @@
 
 :exclamation:  **Décision** : le wiki sera utilisé pour publier les compte-rendus de réunion
 
-Revue des tâches prévue pour la semaine 1
+Revue des tâches prévues pour la semaine 1
 
 Tâche | Responsable | Description | Inconnues
 --- | --- | --- | ---
@@ -31,9 +31,9 @@ Create social network profiles for the project | Pierre-Alain  | :exclamation: *
 **Cédric**
 - [x] Finaliser compte-rendu #1
 - [ ] Créer le blog du projet
-- [ ] Créer un Transifex pour le projet
-- [ ] Contacter les participants potentiels au projet pour un premier meeting d'introduction
-- [ ] Contacter Samuel Huron (@cybunk) pour poursuivre recherche sur la gamification
+- [x] Créer un Transifex pour le projet
+- [x] Contacter les participants potentiels au projet pour un premier meeting d'introduction
+- [x] Contacter Samuel Huron (@cybunk) pour poursuivre recherche sur la gamification
 
 **Pierre-Alain**
 - [ ] Proposer un format pour les cartes
@@ -42,7 +42,7 @@ Create social network profiles for the project | Pierre-Alain  | :exclamation: *
 
 **Tous**
 - [ ] Poursuivre la réflexion sur les modes de jeu
-- [ ] Chercher des potentiels développeurs pour le projet
+- [x] Chercher des potentiels développeurs pour le projet
 
 
 
