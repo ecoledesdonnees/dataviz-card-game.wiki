@@ -1,5 +1,3 @@
-# Project Documentation Template
-
 The table below provides the elements to include in your project documentation at minimum. Feel free to add more elements to clarify your projects if needed (photos or else).
 
 Item | Description | Format
