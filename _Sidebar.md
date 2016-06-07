@@ -17,6 +17,7 @@
 
 * [[Project Documentation Template]]
 * [[Project Report]]
+* [[Workshop Documentation Template]]
 
 
 
