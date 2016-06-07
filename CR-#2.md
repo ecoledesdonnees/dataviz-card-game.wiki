@@ -111,12 +111,13 @@ Français/Anglais :
 **Pierre-Alain & Sylvia**
 
 - [x] Proposer des idées de formats de carte
-- [ ] Proposer des idées de logo, couleurs et iconographie pour le blog (nouveau)
+- [x] Proposer des idées de logo, couleurs et iconographie pour le blog (nouveau)
 - [ ] Proposer des idées de processus pour l’impression de prototypes (nouveau)
 
 **Pierre-Alain**
 
-- [ ] Créer un wireframe pour le brief dévelopeur
+- [x] Créer un wireframe pour le brief dévelopeur
+- [x] Créer un profil Twitter dédié au projet
 
 **Tous**
 
