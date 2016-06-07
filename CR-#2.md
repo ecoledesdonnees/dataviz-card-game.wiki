@@ -102,7 +102,7 @@ Français/Anglais :
 **Cédric**
 
 - [ ] Créer blog sur Github
-- [ ] Relancer Samuel H sur les questions de la gamification et de l’évaluation des prototypes
+- [x] Relancer Samuel H sur les questions de la gamification et de l’évaluation des prototypes
 - [ ] Créer format compte-rendu anglais/français pour audiences externes (nouveau)
 - [ ] Faire l'ébauche des questionnaires (nouveau)
 - [ ] Proposer une nouvelle date pour le call avec Samuel Huron et Samuel Goeta (nouveau)
@@ -110,7 +110,7 @@ Français/Anglais :
 
 **Pierre-Alain & Sylvia**
 
-- [ ] Proposer des idées de formats de carte
+- [x] Proposer des idées de formats de carte
 - [ ] Proposer des idées de logo, couleurs et iconographie pour le blog (nouveau)
 - [ ] Proposer des idées de processus pour l’impression de prototypes (nouveau)
 
@@ -120,5 +120,5 @@ Français/Anglais :
 
 **Tous**
 
-- [ ] Trouver des développeurs intéressés
-- [ ] Réfléchir à des règles de jeu
+- [x] Trouver des développeurs intéressés
+- [x] Réfléchir à des règles de jeu
