@@ -36,9 +36,9 @@ Create social network profiles for the project | Pierre-Alain  | :exclamation: *
 - [x] Contacter Samuel Huron (@cybunk) pour poursuivre recherche sur la gamification
 
 **Pierre-Alain**
-- [ ] Proposer un format pour les cartes
+- [x] Proposer un format pour les cartes
 - [ ] Explorer visuellement le [[Brief site web]]
-- [ ] Créer un profil Twitter dédié au projet
+- [x] Créer un profil Twitter dédié au projet
 
 **Tous**
 - [ ] Poursuivre la réflexion sur les modes de jeu
