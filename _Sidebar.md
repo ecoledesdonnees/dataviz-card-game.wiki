@@ -6,7 +6,7 @@
 
 ### Meta
 * [[Modèle pour compte-rendus]]
-* [[Modèle pour rapport bimensuel]]  
+* [[Project Documentation Template]]  
 * [[Modèle pour règles de jeu]]  
 * [[Brief site web]]
 * [[Liens utiles ]]
