@@ -1,4 +1,4 @@
-:date: 8/05/2015  
+:date: 8/05/2016  
 :busts_in_silhouette: Cédric, Pierre-Alain, Sylvia  
 :clipboard: Bilan de la première semaine, review des tâches de la seconde semaine  
 
