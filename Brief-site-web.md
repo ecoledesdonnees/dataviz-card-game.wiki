@@ -1,4 +1,6 @@
-![](https://raw.githubusercontent.com/ecoledesdonnees/dataviz-card-game/master/visuals/logoDatavizCardGame.png)
+Visuels:
+* [Flowchart](https://github.com/ecoledesdonnees/dataviz-card-game/blob/master/visuals/Dataviz%20website%20Flowchart%20v3.pdf)
+* [Desktop Wireframes](https://github.com/ecoledesdonnees/dataviz-card-game/blob/master/visuals/Dataviz%20website%20Wireframes%20v2.pdf)
 
 ## Contexte
 
