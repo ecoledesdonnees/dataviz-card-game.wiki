@@ -1,4 +1,7 @@
+![](https://raw.githubusercontent.com/ecoledesdonnees/dataviz-card-game/master/visuals/logoDatavizCardGame2.png)
+
 [[Home]]  
+
 
 ## FR
 * [[Rapport du projet]]
