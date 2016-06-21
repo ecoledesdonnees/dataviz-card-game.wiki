@@ -1,13 +1,14 @@
 [[Home]]  
 
 ## FR
+* [[Rapport du projet]]
 
-### Compte-rendus
+#### Compte-rendus
 * [[CR #1]]
 * [[CR #2]]
 * [[CR #3]]
 
-### Meta
+#### Ressources
 * [[Modèle pour compte-rendus]]
 * [[Modèle pour règles de jeu]]  
 * [[Brief site web]]
@@ -15,8 +16,12 @@
 
 ## EN
 
-* [[Project Documentation Template]]
+
 * [[Project Report]]
+
+#### Resources
+
+* [[Project Documentation Template]]
 * [[Workshop Documentation Template]]
 
 
