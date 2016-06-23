@@ -69,8 +69,10 @@ Les fonctionnalités du site peuvent être affinées en concertation avec le dé
 ### Fonctionnalités générales du site web
 
 * Multilingue
-* Google Analytics
 * Responsive Design
+* Choix automatique de la langue du site web en fonction de la locale du visiteur 
+* Google Analytics
+
 * Support de  Internet Explorer autant que possible
 
 ### Pour créer une nouvelle carte histoire
